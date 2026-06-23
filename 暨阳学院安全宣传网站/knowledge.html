@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="网络安全知识 - 暨阳学院大学生网络安全宣传网站">
+    <title>安全知识 - 暨阳学院网络安全宣传</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <div class="header-inner">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🛡</div>
+            <span>暨阳安全宣传</span>
+        </a>
+        <button class="menu-toggle" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">🏠 首页</a></li>
+                <li><a href="knowledge.html" class="nav-link active">📚 安全知识</a></li>
+                <li><a href="cases.html" class="nav-link">⚠️ 案例警示</a></li>
+                <li><a href="prevention.html" class="nav-link">🛡 防范措施</a></li>
+                <li><a href="about.html" class="nav-link">ℹ️ 关于我们</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- Page Banner -->
+<section class="page-banner">
+    <div class="container">
+        <h1>📚 网络安全知识</h1>
+        <p class="breadcrumb"><a href="index.html">首页</a> / 安全知识</p>
+    </div>
+</section>
+
+<!-- Tabs Navigation -->
+<section class="section">
+    <div class="container">
+        <div class="tabs-nav">
+            <button class="tab-btn active" data-tab="tab-phishing">🎣 钓鱼防范</button>
+            <button class="tab-btn" data-tab="tab-privacy">🔐 信息保护</button>
+            <button class="tab-btn" data-tab="tab-fraud">💳 电信诈骗</button>
+            <button class="tab-btn" data-tab="tab-social">📱 社交安全</button>
+            <button class="tab-btn" data-tab="tab-password">🔑 密码安全</button>
+            <button class="tab-btn" data-tab="tab-wifi">🌐 公共WiFi</button>
+        </div>
+
+        <!-- Tab 1: Phishing -->
+        <div class="tab-panel active" id="tab-phishing">
+            <div class="alert alert-danger">
+                <span class="alert-icon">⚠️</span>
+                <div><strong>高危预警：</strong>网络钓鱼是大学生最容易遭遇的网络安全威胁之一，据统计超过60%的大学生曾收到过钓鱼邮件或短信。</div>
+            </div>
+
+            <h2 style="margin-bottom:24px;color:var(--dark);">🎣 网络钓鱼攻击全面解析</h2>
+
+            <div class="cards-grid">
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">01</span>
+                        <h3>什么是网络钓鱼？</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>网络钓鱼（Phishing）是一种通过伪造看似合法的通信（如邮件、短信、网站），诱骗用户泄露敏感信息（如用户名、密码、银行卡号）的网络攻击手段。攻击者常伪装成学校、银行、电商平台等可信机构。</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">02</span>
+                        <h3>钓鱼邮件的典型特征</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>• 发件人地址可疑（如 admin@school-secure.xyz 而非官方域名）</p>
+                        <p>• 包含紧急或威胁性语言（"您的账户将在24小时内被注销！"）</p>
+                        <p>• 要求点击链接或下载附件</p>
+                        <p>• 包含拼写错误或语法问题</p>
+                        <p>• 链接指向的网址与显示文字不符</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">03</span>
+                        <h3>如何识别钓鱼网站？</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>• <strong>检查网址：</strong>钓鱼网站常使用与真实网站相似的域名（如 jiyang-edu.com 替代 jiyang.edu.cn）</p>
+                        <p>• <strong>查看SSL证书：</strong>点击浏览器地址栏的锁图标，确认证书有效</p>
+                        <p>• <strong>注意页面质量：</strong>钓鱼网站往往存在排版混乱、图片模糊等问题</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">04</span>
+                        <h3>防范措施</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>• 不轻信来历不明的邮件和短信</p>
+                        <p>• 鼠标悬停查看链接真实地址</p>
+                        <p>• 核实发件人身份（电话或当面确认）</p>
+                        <p>• 在浏览器中手动输入网址访问重要网站</p>
+                        <p>• 安装并使用反钓鱼浏览器插件</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 2: Privacy -->
+        <div class="tab-panel" id="tab-privacy">
+            <div class="alert alert-info">
+                <span class="alert-icon">ℹ️</span>
+                <div><strong>法律依据：</strong>《中华人民共和国个人信息保护法》于2021年11月1日正式施行，为个人信息安全提供了法律保障。</div>
+            </div>
+
+            <h2 style="margin-bottom:24px;color:var(--dark);">🔐 个人信息保护指南</h2>
+
+            <div class="cards-grid">
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">01</span>
+                        <h3>哪些属于个人信息？</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>姓名、学号、身份证号、手机号码、家庭住址、银行卡号、人脸信息、指纹信息、行踪轨迹、上网记录等都属于受法律保护的个人信息。尤其在校园环境中，学号和身份证号要格外注意保护。</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">02</span>
+                        <h3>信息泄露的常见途径</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>• 参与不明来源的问卷调研和抽奖活动</p>
+                        <p>• 随意扫描街头的二维码</p>
+                        <p>• 在社交平台公开晒证件、车票、录取通知书</p>
+                        <p>• 使用不安全的公共WiFi</p>
+                        <p>• 快递单、外卖单未妥善处理</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">03</span>
+                        <h3>保护个人信息"七不要"</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>1. 不要在社交平台公开晒敏感证件照片</p>
+                        <p>2. 不要随意授权App获取通讯录/位置权限</p>
+                        <p>3. 不要使用同一密码登录所有网站</p>
+                        <p>4. 不要在不安全的环境下输入敏感信息</p>
+                        <p>5. 不要将验证码告诉任何人</p>
+                        <p>6. 不要随意丢弃含个人信息的纸质文件</p>
+                        <p>7. 不要使用来源不明的USB设备</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 3: Fraud -->
+        <div class="tab-panel" id="tab-fraud">
+            <div class="alert alert-warning">
+                <span class="alert-icon">⚡</span>
+                <div><strong>紧急提醒：</strong>电信诈骗手段不断翻新，大学生群体因社会经验不足，已成为诈骗分子的重点目标。</div>
+            </div>
+
+            <h2 style="margin-bottom:24px;color:var(--dark);">💳 校园常见电信诈骗类型</h2>
+
+            <div class="cards-grid">
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">01</span>
+                        <h3>刷单返利诈骗</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>诈骗分子以"高薪兼职"、"日结300"为诱饵，先让学生尝到小额甜头，待信任建立后诱导大额投入，随后以各种借口拒绝返还。所有要求先垫付资金的兼职都是诈骗。</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">02</span>
+                        <h3>冒充熟人诈骗</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>诈骗分子盗取学生QQ/微信账号，冒充其向好友借钱，或者冒充辅导员、班主任向学生索要"培训费"、"教材费"。涉及转账务必通过电话或视频确认。</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">03</span>
+                        <h3>校园贷/套路贷</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>以"低息"、"无抵押"、"快速到账"为噱头吸引学生借款，实际年利率远超法定标准。一旦逾期，通过暴力催收、威胁恐吓等手段逼迫还款。请通过正规渠道获取金融服务。</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">04</span>
+                        <h3>网购退款诈骗</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>骗子冒充淘宝/京东客服，谎称订单异常需退款，诱导学生点击钓鱼链接或提供银行卡信息。正规电商平台不会通过短信链接办理退款业务。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 4: Social -->
+        <div class="tab-panel" id="tab-social">
+            <h2 style="margin-bottom:24px;color:var(--dark);">📱 社交媒体安全使用指南</h2>
+
+            <div class="cards-grid">
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">01</span>
+                        <h3>朋友圈安全设置</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>• 将朋友圈可见范围设置为"朋友"而非"公开"</p>
+                        <p>• 关闭"允许陌生人查看十条朋友圈"</p>
+                        <p>• 定期清理不熟悉的好友</p>
+                        <p>• 不要晒火车票、机票、准考证等含个人信息的内容</p>
+                        <p>• 关闭社交软件的"附近的人"功能</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">02</span>
+                        <h3>社交工程攻击识别</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>社交工程攻击是指利用人的心理弱点（如信任、好奇、恐惧），通过社交互动获取信息或访问权限。常见的包括：伪装成学长学姐套近乎、假借问卷调查获取隐私、利用求助心理博取同情等。</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">03</span>
+                        <h3>防范网络欺凌</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>• 不参与网络暴力和人肉搜索</p>
+                        <p>• 遭遇网络欺凌时保留证据并截图</p>
+                        <p>• 及时向辅导员或学校保卫处报告</p>
+                        <p>• 善用社交平台的举报和屏蔽功能</p>
+                        <p>• 保持积极心态，必要时寻求心理帮助</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 5: Password -->
+        <div class="tab-panel" id="tab-password">
+            <h2 style="margin-bottom:24px;color:var(--dark);">🔑 密码安全管理</h2>
+
+            <div class="cards-grid">
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">01</span>
+                        <h3>强密码的构成要素</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>一个安全的密码应同时包含：大写字母、小写字母、数字、特殊符号，长度不少于12位。例如：<code>JY_College@2025safe</code> 就是一个较好的密码。避免使用生日、姓名拼音、学号、123456等易猜测内容。</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">02</span>
+                        <h3>密码管理好习惯</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>• 不同平台使用不同密码（至少重要账号要区分）</p>
+                        <p>• 推荐使用密码管理器（如Bitwarden、1Password）</p>
+                        <p>• 开启多因素认证（MFA），增加第二层保护</p>
+                        <p>• 每3-6个月更换一次重要密码</p>
+                        <p>• 不在浏览器中保存重要账号的密码</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">03</span>
+                        <h3>多因素认证（MFA）</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>多因素认证要求用户在登录时提供两种或以上验证方式：</p>
+                        <p>• <strong>你知道的：</strong>密码或PIN码</p>
+                        <p>• <strong>你拥有的：</strong>手机验证码、硬件密钥</p>
+                        <p>• <strong>你是的：</strong>指纹、面部识别等生物特征</p>
+                        <p>即使密码泄露，开启MFA后账号依然安全。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 6: WiFi -->
+        <div class="tab-panel" id="tab-wifi">
+            <div class="alert alert-warning">
+                <span class="alert-icon">📡</span>
+                <div><strong>注意：</strong>公共WiFi的安全性无法保证，黑客可能在同一网络下监听你的所有网络通信。</div>
+            </div>
+
+            <h2 style="margin-bottom:24px;color:var(--dark);">🌐 公共WiFi安全使用</h2>
+
+            <div class="cards-grid">
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">01</span>
+                        <h3>公共WiFi的三大风险</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p><strong>1. 中间人攻击：</strong>攻击者在用户和WiFi热点之间拦截通信数据。</p>
+                        <p><strong>2. 钓鱼WiFi：</strong>设置与正规WiFi名称相似的假热点，诱导用户连接。</p>
+                        <p><strong>3. 恶意软件注入：</strong>通过不安全的网络向用户设备植入木马程序。</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">02</span>
+                        <h3>安全使用公共WiFi的原则</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>• 使用校园官方WiFi，不连接来源不明的热点</p>
+                        <p>• 连接公共WiFi时避免登录网银、输入密码</p>
+                        <p>• 使用VPN加密所有网络通信</p>
+                        <p>• 关闭设备的"自动连接WiFi"功能</p>
+                        <p>• 确保访问的网站使用HTTPS（浏览器地址栏有🔒）</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-header">
+                        <span class="tip-card-number">03</span>
+                        <h3>校园网安全使用建议</h3>
+                    </div>
+                    <div class="tip-card-body">
+                        <p>• 首次登录校园网后立即修改初始密码</p>
+                        <p>• 不要在多个设备间共享同一个登录凭证</p>
+                        <p>• 离开宿舍或图书馆时锁定电脑屏幕</p>
+                        <p>• 定期检查账号的登录记录和异常活动</p>
+                        <p>• 安装并及时更新杀毒软件和防火墙</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="section" style="background:#fff;">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">❓ 常见问题</span>
+            <h2 class="section-title">网络安全FAQ</h2>
+            <p class="section-desc">关于网络安全，同学们最常问的问题</p>
+        </div>
+        <div class="accordion">
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>收到可疑邮件但不确定是不是钓鱼邮件，该怎么办？</span>
+                    <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-body">
+                    <div class="accordion-body-inner">
+                        <p>首先，<strong>不要点击邮件中的任何链接或下载附件</strong>。然后检查发件人的完整邮箱地址（而不只是显示名称），查看是否有拼写错误或不寻常的域名。你可以通过其他渠道（如电话、微信）联系发件人进行核实。如果确定是钓鱼邮件，请将其标记为垃圾邮件并删除。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>我的社交媒体账号被盗了怎么办？</span>
+                    <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-body">
+                    <div class="accordion-body-inner">
+                        <p>立即尝试通过"忘记密码"功能重置密码。如果能登录，马上修改密码并开启双重认证。检查并撤销不明设备/会话的登录权限。通知好友不要相信该账号发出的可疑消息。向平台官方报告账号被盗情况。同时检查其他使用相同密码的账号是否安全。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>如何判断一个二维码是否安全？</span>
+                    <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-body">
+                    <div class="accordion-body-inner">
+                        <p>仅从外观无法判断二维码的安全性。最佳做法是：<strong>只扫描来源可靠的二维码</strong>（如官方公众号、校内公告栏等）。扫码前先检查二维码是否有被覆盖或替换的痕迹。可以使用带有二维码预览功能的安全扫码工具，在跳转前先查看URL是否可疑。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>什么是"帮信罪"？大学生为什么容易触犯？</span>
+                    <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-body">
+                    <div class="accordion-body-inner">
+                        <p><strong>帮助信息网络犯罪活动罪（帮信罪）</strong>是指明知他人利用信息网络实施犯罪，仍为其提供互联网接入、支付结算等帮助的行为。大学生可能因出借银行卡、电话卡给他人使用，或参与"跑分"（为赌博网站转移资金）而触犯此罪。请保护好自己的"两卡"，切勿因小利触犯法律。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>🛡 暨阳学院网络安全宣传</h4>
+                <p>致力于提高大学生网络安全意识，共建清朗校园网络空间。</p>
+            </div>
+            <div class="footer-col">
+                <h4>📑 快速导航</h4>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="knowledge.html">安全知识</a></li>
+                    <li><a href="cases.html">案例警示</a></li>
+                    <li><a href="prevention.html">防范措施</a></li>
+                    <li><a href="about.html">关于我们</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>📞 紧急联系</h4>
+                <ul>
+                    <li>校园报警电话：110（内线）</li>
+                    <li>网络中心热线：0575-xxxxxxx</li>
+                    <li>邮箱：security@jiyang.edu.cn</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 暨阳学院大学生网络安全宣传网站 | 课程设计作品</p>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" aria-label="返回顶部">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

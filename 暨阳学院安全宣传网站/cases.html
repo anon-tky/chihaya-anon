@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="案例警示 - 暨阳学院大学生网络安全宣传网站">
+    <title>案例警示 - 暨阳学院网络安全宣传</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <div class="header-inner">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🛡</div>
+            <span>暨阳安全宣传</span>
+        </a>
+        <button class="menu-toggle" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">🏠 首页</a></li>
+                <li><a href="knowledge.html" class="nav-link">📚 安全知识</a></li>
+                <li><a href="cases.html" class="nav-link active">⚠️ 案例警示</a></li>
+                <li><a href="prevention.html" class="nav-link">🛡 防范措施</a></li>
+                <li><a href="about.html" class="nav-link">ℹ️ 关于我们</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- Page Banner -->
+<section class="page-banner">
+    <div class="container">
+        <h1>⚠️ 案例警示</h1>
+        <p class="breadcrumb"><a href="index.html">首页</a> / 案例警示</p>
+    </div>
+</section>
+
+<!-- Overview Stats -->
+<section class="section" style="padding-bottom:0;">
+    <div class="container">
+        <div class="alert alert-danger">
+            <span class="alert-icon">🚨</span>
+            <div><strong>触目惊心：</strong>据统计，每年全国大学生因网络诈骗遭受的损失超过数亿元。以下案例均改编自真实事件，希望同学们引以为戒。</div>
+        </div>
+    </div>
+</section>
+
+<!-- Case List -->
+<section class="section">
+    <div class="container">
+
+        <!-- Case 1 -->
+        <div style="background:#fff;border-radius:var(--radius-lg);padding:32px;margin-bottom:24px;box-shadow:var(--shadow-sm);border-left:5px solid var(--danger);">
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+                <span style="background:var(--danger);color:#fff;padding:6px 14px;border-radius:14px;font-size:0.8rem;font-weight:700;">高危</span>
+                <span style="color:var(--gray-500);font-size:0.85rem;">📅 2024年9月</span>
+                <span style="color:var(--gray-500);font-size:0.85rem;">📍 某985高校</span>
+                <span style="color:var(--danger);font-weight:700;font-size:0.9rem;">💸 被骗金额: ¥50,000</span>
+            </div>
+            <h3 style="font-size:1.3rem;margin-bottom:12px;color:var(--dark);">案例一：冒充辅导员邮件诈骗</h3>
+            <p style="color:var(--gray-700);line-height:1.8;margin-bottom:16px;">
+                新学期开学第二周，某高校大一新生小李收到一封自称来自辅导员的邮件。邮件称学校正在评选"优秀新生奖学金"，要求学生点击链接填写个人及银行卡信息以便发放奖金。邮件末尾还附带了辅导员的"电子签名"，看起来非常正规。
+            </p>
+            <p style="color:var(--gray-700);line-height:1.8;margin-bottom:16px;">
+                小李信以为真，点击链接进入一个与学校官网几乎一模一样的页面，按照要求填写了姓名、学号、身份证号、银行卡号及手机验证码。第二天，小李发现卡内5万元生活费被分5笔转走，而辅导员表示从未发送此类邮件。
+            </p>
+            <div style="background:var(--gray-50);padding:16px;border-radius:var(--radius-sm);margin-top:12px;">
+                <strong style="color:var(--secondary);">✅ 正确做法：</strong> 收到涉及钱财、个人信息的通知，务必通过电话或当面与辅导员核实。学校官方通知不会通过邮件索要银行卡验证码。
+            </div>
+        </div>
+
+        <!-- Case 2 -->
+        <div style="background:#fff;border-radius:var(--radius-lg);padding:32px;margin-bottom:24px;box-shadow:var(--shadow-sm);border-left:5px solid var(--warning);">
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+                <span style="background:var(--warning);color:#333;padding:6px 14px;border-radius:14px;font-size:0.8rem;font-weight:700;">中危</span>
+                <span style="color:var(--gray-500);font-size:0.85rem;">📅 2024年11月</span>
+                <span style="color:var(--gray-500);font-size:0.85rem;">📍 某省属高校</span>
+                <span style="color:var(--danger);font-weight:700;font-size:0.9rem;">💸 被骗金额: ¥28,000</span>
+            </div>
+            <h3 style="font-size:1.3rem;margin-bottom:12px;color:var(--dark);">案例二：兼职刷单陷阱层层加码</h3>
+            <p style="color:var(--gray-700);line-height:1.8;margin-bottom:16px;">
+                大三学生小张在QQ兼职群看到一则广告："淘宝刷单，每单佣金30-80元，日结300-500元，适合大学生"。小张加了对方好友后，被拉入一个"任务群"。前两单，小张用200元"刷"了一笔，很快收到220元（本金+佣金）。第三单金额提升到1000元，也顺利返款+佣金。
+            </p>
+            <p style="color:var(--gray-700);line-height:1.8;margin-bottom:16px;">
+                建立信任后，对方推出"联单任务"，要求连续完成5单、金额累计达2.8万元才能返还。小张做完后发现本金和佣金迟迟不到账。对方以"系统故障"、"需再补一单激活"为由要求继续转账。小张这才意识到被骗。
+            </p>
+            <div style="background:var(--gray-50);padding:16px;border-radius:var(--radius-sm);margin-top:12px;">
+                <strong style="color:var(--secondary);">✅ 正确做法：</strong> "刷单"本身就是违法行为。所有要求"先垫付、后返利"的兼职都是诈骗。正规兼职不会要求你支付任何费用。
+            </div>
+        </div>
+
+        <!-- Case 3 -->
+        <div style="background:#fff;border-radius:var(--radius-lg);padding:32px;margin-bottom:24px;box-shadow:var(--shadow-sm);border-left:5px solid var(--danger);">
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+                <span style="background:var(--danger);color:#fff;padding:6px 14px;border-radius:14px;font-size:0.8rem;font-weight:700;">高危</span>
+                <span style="color:var(--gray-500);font-size:0.85rem;">📅 2025年3月</span>
+                <span style="color:var(--gray-500);font-size:0.85rem;">📍 某财经大学</span>
+                <span style="color:var(--danger);font-weight:700;font-size:0.9rem;">💸 被骗金额: ¥120,000</span>
+            </div>
+            <h3 style="font-size:1.3rem;margin-bottom:12px;color:var(--dark);">案例三："注销校园贷"诈骗</h3>
+            <p style="color:var(--gray-700);line-height:1.8;margin-bottom:16px;">
+                研究生小王接到一个自称是"京东金融客服"的电话，对方准确说出了小王的姓名、身份证号、学校名称和入学年份。对方声称小王在校期间注册过"校园贷"账号，按照国家政策需要注销，否则将影响个人征信。
+            </p>
+            <p style="color:var(--gray-700);line-height:1.8;margin-bottom:16px;">
+                小王在对方指导下下载了腾讯会议App开启屏幕共享，并在多个借贷平台申请贷款，将12万元贷款转入对方指定的"清算账户"。对方承诺注销完成后全部返还，随后失联。实际上，这是典型的"注销校园贷"诈骗套路。
+            </p>
+            <div style="background:var(--gray-50);padding:16px;border-radius:var(--radius-sm);margin-top:12px;">
+                <strong style="color:var(--secondary);">✅ 正确做法：</strong> 个人征信由中国人民银行统一管理，任何机构或个人无权随意修改/注销。接到此类电话直接挂断，通过官方渠道核实。
+            </div>
+        </div>
+
+        <!-- Case 4 -->
+        <div style="background:#fff;border-radius:var(--radius-lg);padding:32px;margin-bottom:24px;box-shadow:var(--shadow-sm);border-left:5px solid var(--warning);">
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+                <span style="background:var(--warning);color:#333;padding:6px 14px;border-radius:14px;font-size:0.8rem;font-weight:700;">中危</span>
+                <span style="color:var(--gray-500);font-size:0.85rem;">📅 2025年4月</span>
+                <span style="color:var(--gray-500);font-size:0.85rem;">📍 某大学城</span>
+                <span style="color:var(--danger);font-weight:700;font-size:0.9rem;">💸 信息泄露</span>
+            </div>
+            <h3 style="font-size:1.3rem;margin-bottom:12px;color:var(--dark);">案例四：钓鱼WiFi窃取校园网账号</h3>
+            <p style="color:var(--gray-700);line-height:1.8;margin-bottom:16px;">
+                某大学城图书馆区域出现了一个名为"Campus-Free-WiFi"的免费WiFi信号。多名学生连接后，浏览器自动跳转到一个与校园网登录页面几乎相同的网页，要求输入学号和密码。短短一周内，超过200名学生的校园网账号被窃取。
+            </p>
+            <p style="color:var(--gray-700);line-height:1.8;margin-bottom:16px;">
+                黑客利用窃取的账号登录学校教务系统，篡改选课信息，甚至利用部分学生在其他平台使用相同密码的习惯，进一步盗取了他们的社交账号和网购账号。
+            </p>
+            <div style="background:var(--gray-50);padding:16px;border-radius:var(--radius-sm);margin-top:12px;">
+                <strong style="color:var(--secondary);">✅ 正确做法：</strong> 只连接学校官方提供的WiFi网络，注意核对WiFi名称。连接任何公共WiFi时，使用VPN加密通信。
+            </div>
+        </div>
+
+        <!-- Case 5 -->
+        <div style="background:#fff;border-radius:var(--radius-lg);padding:32px;margin-bottom:24px;box-shadow:var(--shadow-sm);border-left:5px solid var(--danger);">
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+                <span style="background:var(--danger);color:#fff;padding:6px 14px;border-radius:14px;font-size:0.8rem;font-weight:700;">高危</span>
+                <span style="color:var(--gray-500);font-size:0.85rem;">📅 2025年5月</span>
+                <span style="color:var(--gray-500);font-size:0.85rem;">📍 某职业技术学院</span>
+                <span style="color:var(--danger);font-weight:700;font-size:0.9rem;">💸 被骗金额: ¥35,000</span>
+            </div>
+            <h3 style="font-size:1.3rem;margin-bottom:12px;color:var(--dark);">案例五：虚假游戏账号交易</h3>
+            <p style="color:var(--gray-700);line-height:1.8;margin-bottom:16px;">
+                大二学生小陈在游戏论坛看到有人高价收购游戏账号。对方提出通过"第三方担保交易平台"进行交易，并发送了一个看起来很专业的交易平台链接。小陈在该平台注册后，平台"客服"表示需要先缴纳"保证金"才能交易。
+            </p>
+            <p style="color:var(--gray-700);line-height:1.8;margin-bottom:16px;">
+                小陈先后缴纳了"保证金"、"解冻金"、"实名认证费"共3.5万元后，"客服"和买家同时失联，所谓的"交易平台"也无法访问。实际上，该平台本身就是诈骗分子搭建的钓鱼网站。
+            </p>
+            <div style="background:var(--gray-50);padding:16px;border-radius:var(--radius-sm);margin-top:12px;">
+                <strong style="color:var(--secondary);">✅ 正确做法：</strong> 游戏账号交易应通过官方认可的平台进行。任何要求缴纳"保证金"、"解冻金"的交易都是诈骗。
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Warning Section -->
+<section class="section" style="background:#fff;">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">🔍 诈骗共性特征</span>
+            <h2 class="section-title">这些案例有什么共同点？</h2>
+            <p class="section-desc">识别诈骗套路，从这些共性信号入手</p>
+        </div>
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon red">🎯</div>
+                <h3 class="card-title">个人信息精准掌握</h3>
+                <p class="card-text">诈骗分子往往能准确说出你的姓名、学校、专业等信息，这是他们通过非法渠道获取的。不要因为对方"了解你"就放松警惕。</p>
+            </div>
+            <div class="card">
+                <div class="card-icon yellow">⏰</div>
+                <h3 class="card-title">制造紧急感</h3>
+                <p class="card-text">"账户即将被注销"、"限时优惠"、"不处理会影响征信"——诈骗者会用紧迫性语言让你来不及理性思考。</p>
+            </div>
+            <div class="card">
+                <div class="card-icon red">💰</div>
+                <h3 class="card-title">先要求转账或付费</h3>
+                <p class="card-text">无论是"保证金"、"解冻金"还是"认证费"，任何在交易前要求你付款的行为都值得高度怀疑。</p>
+            </div>
+            <div class="card">
+                <div class="card-icon blue">🔗</div>
+                <h3 class="card-title">引导至非官方平台</h3>
+                <p class="card-text">通过短信、QQ、微信发送链接，而非引导你通过官方App或网站操作。这些链接往往指向仿冒的钓鱼网站。</p>
+            </div>
+            <div class="card">
+                <div class="card-icon green">📵</div>
+                <h3 class="card-title">拒绝正规沟通渠道</h3>
+                <p class="card-text">诈骗分子会避免使用可追溯的沟通方式。他们不会与你视频通话，也不会同意通过学校官方渠道确认身份。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>🛡 暨阳学院网络安全宣传</h4>
+                <p>致力于提高大学生网络安全意识，共建清朗校园网络空间。</p>
+            </div>
+            <div class="footer-col">
+                <h4>📑 快速导航</h4>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="knowledge.html">安全知识</a></li>
+                    <li><a href="cases.html">案例警示</a></li>
+                    <li><a href="prevention.html">防范措施</a></li>
+                    <li><a href="about.html">关于我们</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>📞 紧急联系</h4>
+                <ul>
+                    <li>校园报警电话：110（内线）</li>
+                    <li>网络中心热线：0575-xxxxxxx</li>
+                    <li>邮箱：security@jiyang.edu.cn</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 暨阳学院大学生网络安全宣传网站 | 课程设计作品</p>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" aria-label="返回顶部">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
